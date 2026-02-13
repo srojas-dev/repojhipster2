@@ -1,0 +1,29 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authManagement": false,
+    "authType": "oauth2",
+    "authenticationType": "oauth2",
+    "baseName": "adsd",
+    "clientFramework": "react",
+    "creationTimestamp": 1770975363277,
+    "dataBaseName": "adsd",
+    "databaseType": "mongodb",
+    "devDatabaseType": "mongodb",
+    "devServerPort": 9060,
+    "enableHibernateCache": false,
+    "enableTranslation": false,
+    "entities": [],
+    "frontFramework": "react",
+    "internalization": false,
+    "javaPackageName": "l.l.l",
+    "jhipsterVersion": "8.1.0",
+    "languages": [
+      "es"
+    ],
+    "nativeLanguage": "es",
+    "packageName": "l.l.l",
+    "prodDatabaseType": "mongodb",
+    "skipUserManagement": true
+  }
+}
